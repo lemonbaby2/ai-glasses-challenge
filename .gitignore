@@ -1,0 +1,30 @@
+# 大体积原始数据（用 scripts/download_data.py 重新获取）
+real_data/
+data/coffee/*.mp4
+data/ego4d/*.parquet
+assets/ai_glasses_REAL_120s.mp4
+assets/scene_s03.jpg
+outputs/
+frames/
+real_frames_render/
+
+# 根目录重复文件（已归档到 docs/source 和 notebooks）
+/*.docx
+/*.ipynb
+
+# 本地工作日志（非项目产物）
+.workbuddy/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

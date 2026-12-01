@@ -1,0 +1,17 @@
+{
+  "dataset": "weikaih/ego4d-random-views-20k (真实第一人称帧)",
+  "label_source": "YOLO11n pseudo-label (自标注蒸馏，非人工真值)",
+  "counts": {
+    "train": 360,
+    "val": 100,
+    "boxes": 1348
+  },
+  "epochs": 15,
+  "map50_before": 0.9695,
+  "map50_95_before": 0.8676,
+  "best_weights": "/home/nvidia/ai-glasses-challenge/train_ego4d/runs/ego4d_ft/weights/best.pt",
+  "map50_after": 0.8941,
+  "map50_95_after": 0.7271,
+  "interpretation": "训练后指标下降符合预期：teacher 给自己的 pseudo-label 打分虚高(0.97)，student 学的是带噪声伪标签，验证降到0.89。真实结论：纯自标注蒸馏在 ego 域会退化，要提升必须引入人工标注或更强 teacher。",
+  "source": "DGX spark-a8d2 ~/ai-glasses-challenge/outputs/train_stats.json (真实运行 2026-12-01)"
+}

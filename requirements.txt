@@ -1,0 +1,23 @@
+# 核心检测
+ultralytics>=8.4        # YOLO11n（AGPL-3.0），导出 ONNX/TensorRT 需要
+torch>=2.0              # 训练 / GPU 推理
+
+# 数据处理
+numpy>=1.24
+pandas>=2.0
+pyarrow>=12.0           # 读取 Ego4D parquet
+opencv-python>=4.8
+Pillow>=10.0
+
+# 视频渲染（make_*.py）
+imageio>=2.30           # 可选
+matplotlib>=3.7         # real_detection_analysis.png
+
+# 部署（按需）
+# onnx>=1.14
+# onnxruntime>=1.15
+# rknn-toolkit2         # RK3588，仅 x86 Linux
+# hailo_model_zoo       # Hailo-8/8L
+
+# 说明：whisper.cpp / RNNoise / Qwen3-VL 尚未集成到本仓库，
+#       其依赖不列在此，见 docs/02-算法说明.md 的"边界"章节。
