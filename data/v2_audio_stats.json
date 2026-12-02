@@ -1,0 +1,30 @@
+{
+ "sample_rate": 16000,
+ "snr_db": 3.0,
+ "samples": 52992,
+ "duration_s": 3.312,
+ "rms_clean": 0.10467,
+ "rms_noisy": 0.12929,
+ "rms_denoised": 0.06897,
+ "denoise_backend": "pyrnnoise",
+ "dsp_chain": [
+  "EQ_220Hz_+5dB",
+  "EQ_1kHz_+2dB",
+  "EQ_3.8kHz_-6dB",
+  "compressor_4:1",
+  "peak_limiter_0.9",
+  "priority_gain_0.95"
+ ],
+ "haptic_level2": {
+  "name": "双振",
+  "pattern": [
+   100,
+   80,
+   2
+  ]
+ },
+ "tts_wav_used": true,
+ "asr_clean": "前方檢測到行人,請注意安全。",
+ "asr_noisy": "前方檢測到行員,請注意安全。",
+ "asr_denoised": "前方檢測到行員,請注意安全"
+}
